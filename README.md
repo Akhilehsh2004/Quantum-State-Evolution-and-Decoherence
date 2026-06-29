@@ -10,7 +10,7 @@ Using **Python** and the **QuTiP library**, the simulation visualizes how quantu
 
 ---
 
-## 🚀 Key Features
+## Key Features
 
 * **Qubit State Simulation:**
   Simulates and visualizes basic qubit states in an ideal, noise-free environment.
@@ -65,7 +65,7 @@ The **Bloch Sphere** is used to visualize the state vector of a qubit and its tr
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 | Technology             | Purpose                                           |
 | ---------------------- | ------------------------------------------------- |
@@ -120,27 +120,17 @@ For a complete explanation of the project, including:
 
 Please refer to the full report:  
 **[Quantum State Evolution and Decoherence Simulation.pdf](Project%20Report/Quantum%20State%20Evolution%20and%20Decoherence%20Simulation.pdf)**
-
----
-
-## ⚠️ Disclaimer
-
-This project is a **personal academic work** and is **not officially licensed by Amrapali University**.
-The code and report are provided **solely for educational and portfolio purposes**.
-
 ---
 
 ## 👨‍💻 Author
 
 **Akhilesh Pant**
-
-* MCA Student, Amrapali University, Haldwani
-* Email: [akhileshpant@gmail.com](mailto:akhileshpant@gmail.com)
+ [akhileshpant@gmail.com](mailto:akhileshpant@gmail.com)
 * GitHub: [github.com/your-username](https://github.com/your-username)
 
 ---
 
-## 🌟 Contributing
+## Contributing
 
 Contributions are welcome!
 If you’d like to improve this project:
@@ -151,13 +141,13 @@ If you’d like to improve this project:
 
 ---
 
-## 📜 License
+## License
 
 This project is open-source and available under the **MIT License**.
 
 ---
 
-## ⭐ Support
+## Support
 
 If you found this project helpful, please **star the repository** to show your support!
 
