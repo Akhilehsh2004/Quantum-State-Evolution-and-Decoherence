@@ -126,7 +126,7 @@ Please refer to the full report:
 
 **Akhilesh Pant**
  [akhileshpant@gmail.com](mailto:akhileshpant@gmail.com)
-* GitHub: [github.com/your-username](https://github.com/your-username)
+* GitHub: [github.com/your-username](https://github.com/AkhileshPant2004)
 
 ---
 
